@@ -8,7 +8,7 @@ This library should cover the majority of the use cases for tactile push buttons
 A common interface will make development easier and it will take less time.  A developer will not have to learn a new library for every button type.
 
 ### Provide for Easy Extensibility
-You have a 
+If you specific button behavior that is not provided for, then it should be very, very easy to implement.  Using this library, you should be able to implement your logic in a few lines of code.
 
 ## Why is this Library so Large?
 In order to follow good coding practices, all the classes had to be derived from a common class.  So for one, it would be a logistical nightmare to try to separate each button behavior into separate libraries.
