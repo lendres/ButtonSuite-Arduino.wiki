@@ -1,6 +1,7 @@
 # Introduction
-There are plenty of button libraries available for Arduino, so what makes this one different?  It is one-stop shopping for all your button needs.  Well, that's the idea anyway.  The objectives of this library are:
+There are plenty of button libraries available for Arduino, so what makes this one different?  It is one-stop shopping for all your button needs.  Well, that's the idea anyway.
 
+# Library Objectives
 ### Most Button Needs are Met
 This library should cover the majority of the use cases for tactile push buttons.
 
