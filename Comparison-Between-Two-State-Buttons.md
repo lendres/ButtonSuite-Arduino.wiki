@@ -3,4 +3,4 @@ There are several two-state buttons available in this library.  Each has unique 
 
 # Comparison
 The following is a visual representation of how each button behaves.
-![Two-State Button Comparison](documentation/Two State Button Comparison.png)
+![Two-State Button Comparison](https://github.com/lendres/ButtonSuite-Arduino/blob/fb4d7d436aafefc4c5dbc5c059c182e94e0b576c/documentation/Two%20State%20Button%20Comparison.png)
