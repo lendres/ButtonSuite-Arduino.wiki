@@ -5,17 +5,17 @@ There are two main types of button presses, short presses and long presses.  The
 
 The following image is a legend for the other figures.
 <p align="center">
-<img src="https://github.com/lendres/ButtonSuite-Arduino/blob/master/documentation/Button%20Event%20Legend.png" width="200" alt="Button sequence legend.">
+<img src="https://github.com/lendres/ButtonSuite-Arduino/blob/main/documentation/Button%20Event%20Legend.png" width="200" alt="Button sequence legend.">
 </p>
 
 ## Short Press Sequence
 The following is the sequence of events detected during short presses of a button.
 <p align="center">
-<img src="https://github.com/lendres/ButtonSuite-Arduino/blob/master/documentation/Short%20Press%20Sequence.png" width="650" alt="Short press button sequence.">
+<img src="https://github.com/lendres/ButtonSuite-Arduino/blob/main/documentation/Short%20Press%20Sequence.png" width="650" alt="Short press button sequence.">
 </p>
 
 ## Long Press Sequence
 The following is the sequence of events detected during long presses of a button.  Note that after a button is pressed down, there is an interval where _ISSHORTPRESSED_ is returned.  This is because it cannot be determined at this point that a long press is intended.  Only once the long press interval has expired is _ISLONGPRESSED_ returned.
 <p align="center">
-<img src="https://github.com/lendres/ButtonSuite-Arduino/blob/master/documentation/Long%20Press%20Sequence.png" width="650" alt="Long press button sequence.">
+<img src="https://github.com/lendres/ButtonSuite-Arduino/blob/main/documentation/Long%20Press%20Sequence.png" width="650" alt="Long press button sequence.">
 </p>
